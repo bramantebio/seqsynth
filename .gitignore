@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments & lockfiles
+.venv/
+venv/
+ENV/
+uv.lock
+
+# Training datasets & caches (reproducible via scripts/fetch_training_data.py)
+data/
+*.csv
+*.xlsx
+*.pkl
+*.npy
+
+# Testing / linting / typing caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
