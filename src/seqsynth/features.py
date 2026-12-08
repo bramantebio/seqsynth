@@ -10,6 +10,7 @@ import math
 from dataclasses import dataclass
 
 import numpy as np
+import numpy.typing as npt
 from seqlint.complexity import (
     calculate_entropy,
     calculate_kmer_linguistic_complexity,
@@ -283,7 +284,9 @@ def _compute_repeat_9mer_metric(
     return total / float(seq_len)
 
 
-def _window_density_hits(mask: np.ndarray, window_size: int, threshold: float) -> tuple[float, list[Location]]:
+def _window_density_hits(
+    mask: npt.NDArray[np.bool_], window_size: int, threshold: float
+) -> tuple[float, list[Location]]:
     """Return ``(fraction_of_windows_above_threshold, hit_locations)`` for a boolean mask."""
     n = int(mask.shape[0])
     if n < window_size:
